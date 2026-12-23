@@ -14,8 +14,8 @@ the [latest release](https://github.com/Ky0-Nguyen/live-translate-releases/relea
 | Windows | `Live-Translate-Setup-x64.exe` | Windows 10/11, 64-bit |
 | Linux | `Live-Translate-linux-x86_64.AppImage` | x86-64 with PulseAudio or PipeWire |
 
-The first launch downloads a one-time 550 MB speech model. Speech recognition
-runs on your computer; only the recognised text is sent to be translated.
+The first launch downloads a one-time speech model (180 MB, or 550 MB for the
+most accurate model on Apple Silicon). Speech recognition runs on your computer; only the recognised text is sent to be translated.
 
 On Windows the installer is not code-signed yet. If SmartScreen warns you,
 choose **More info → Run anyway**. On Linux, make the AppImage executable
